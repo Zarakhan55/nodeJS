@@ -1,0 +1,2 @@
+Name: Zara
+Node Version: v22.12.0
